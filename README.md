@@ -2,6 +2,8 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/python-science-projects.svg)](https://github.com/YOUR_USERNAME/python-science-projects/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/python-science-projects.svg)](https://github.com/YOUR_USERNAME/python-science-projects/network)
 
 这个仓库包含多个 Python 项目，涵盖从基础编程到量子化学计算的各个领域。适合初学者学习 Python 编程和科学计算概念。
 
